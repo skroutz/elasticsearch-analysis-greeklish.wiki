@@ -1,5 +1,3 @@
-# A full example of a greeklish text pipeline
-
 ### Introduction
 
 This token filter works by creating multiple forms of a single greek token.
